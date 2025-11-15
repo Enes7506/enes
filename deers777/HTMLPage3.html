@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <script>
+
+        function sagakaydir() {
+            if ((parseInt(document.getElementById("kutu").style.marginLeft)) == 400) {
+
+            } else  {
+
+                document.getElementById("kutu").style.marginLeft =
+                    (parseInt(document.getElementById("kutu").style.marginLeft) + 50) + "px";
+
+                // alert(parseInt(document.getElementById("kutu").style.marginleft));
+
+                if ((parseInt(document.getElementById("kutu").style.marginLeft)) == 400) {
+
+                    document.getElementById("kutu").style.backgroundColor = "green";
+
+                } else {
+
+                    document.getElementById("kutu").style.backgroundColor = "red";
+                }
+            }
+        }
+
+        function solakaydir() {
+            if ((parseInt(document.getElementById("kutu").style.marginLeft)) == 0) {
+
+            } else {
+
+                document.getElementById("kutu").style.marginLeft =
+                    (parseInt(document.getElementById("kutu").style.marginLeft) - 50) + "px";
+
+                // alert(parseInt(document.getElementById("kutu").style.marginleft));
+
+                if ((parseInt(document.getElementById("kutu").style.marginLeft)) == 400) {
+
+                    document.getElementById("kutu").style.backgroundColor = "green";
+
+                } else {
+
+                    document.getElementById("kutu").style.backgroundColor = "red";
+                }
+            }
+        }
+
+
+    </script>
+</head>
+<body>
+    <div style="width:500px;  border:2px solid blue; background-color:yellow;">
+
+        <div id="kutu" style="width:100px; height:100px; background-color:red; margin-left:0px;">
+
+
+
+        </div>
+    </div>
+    <input type="button" value="sola kaydır" onclick="solakaydir()" />
+    <input type="button" value="sağa kaydır" onclick="sagakaydir()" />
+</body>
+</html>

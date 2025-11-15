@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <script>
+        var resimler = ["resim/0.jpg", "resim/1.jpg", "resim/2.jpg"];
+        var duyurular = ["duyuru 1", "duyuru  2", "duyuru 3", "duyuru 4"];
+        var sayi = 1;
+        function degistir() {
+
+            
+
+            document.getElementById("slider").src = resimler[(sayi % resimler.length)];
+            document.getElementById("duyuru").innerHTML = duyurular[(sayi % duyurular.length)];
+            sayi++;
+        }
+
+
+
+
+
+    </script>
+</head>
+<body onload=" setInterval(degistir, 3000)">
+    <center>
+
+        <img id="slider" style="width:600px;" src="resim/0.jpg" />
+        <div  id="duyuru"> </div>
+    </center>
+</body>
+</html>
